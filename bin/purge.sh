@@ -1,4 +1,7 @@
 #!/bin/bash
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # Mole - Purge command.
 # Cleans heavy project build artifacts.
 # Interactive selection by project.

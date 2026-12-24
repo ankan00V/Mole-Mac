@@ -1,4 +1,7 @@
 #!/bin/bash
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # Paginated menu with arrow key navigation
 
 set -euo pipefail

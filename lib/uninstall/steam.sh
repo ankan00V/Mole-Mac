@@ -1,4 +1,7 @@
 #!/bin/bash
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # Mole - Steam launcher detection
 #
 # Steam's "create desktop shortcut" writes a tiny shell launcher that only

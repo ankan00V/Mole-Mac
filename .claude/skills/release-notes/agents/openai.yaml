@@ -1,2 +1,5 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 policy:
   allow_implicit_invocation: false

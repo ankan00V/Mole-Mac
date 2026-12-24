@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 // Package main provides the mo status command for real-time system monitoring.
 package main
 

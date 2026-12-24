@@ -1,4 +1,7 @@
 #!/bin/bash
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # Mole - Bundle ID resolution.
 # Resolves whether a bundle ID belongs to an installed application on this system.
 # Spotlight (mdfind) is unreliable: indexing can be off for /Applications, Homebrew

@@ -1,4 +1,7 @@
 #!/bin/bash
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # User GUI Applications Cleanup Module (desktop apps, media, utilities).
 set -euo pipefail
 

@@ -1,4 +1,7 @@
 #!/bin/bash
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # Mole - Uninstall command.
 # Interactive app uninstaller.
 # Removes app files and leftovers.

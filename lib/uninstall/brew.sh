@@ -1,4 +1,7 @@
 #!/bin/bash
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # Mole - Homebrew Cask Uninstallation Support
 # Detects Homebrew-managed casks via Caskroom linkage and uninstalls them via brew
 

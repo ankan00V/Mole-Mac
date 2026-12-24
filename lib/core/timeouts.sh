@@ -1,4 +1,7 @@
 #!/bin/bash
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # Mole - Centralized timeout constants for run_with_timeout calls.
 #
 # Goal: when someone needs to tune "all quick command-availability probes"

@@ -1,4 +1,7 @@
 #!/bin/bash
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # Mole - UI Components
 # Terminal UI utilities: cursor control, keyboard input, spinners, menus
 

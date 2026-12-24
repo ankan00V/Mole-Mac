@@ -1,4 +1,7 @@
 #!/bin/bash
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # Mole - pkgutil receipt helpers.
 # Finds package-installed app bundles outside the standard app locations.
 

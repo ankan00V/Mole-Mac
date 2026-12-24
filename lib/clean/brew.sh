@@ -1,4 +1,7 @@
 #!/bin/bash
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # Clean Homebrew caches and report orphaned dependencies
 # Env: DRY_RUN
 # Skips if run within 7 days, runs cleanup with package-manager timeouts

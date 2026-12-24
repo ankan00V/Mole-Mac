@@ -1,4 +1,7 @@
 #!/bin/bash
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 
 show_clean_help() {
     echo "Usage: mo clean [OPTIONS]"

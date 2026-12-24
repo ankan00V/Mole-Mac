@@ -1,4 +1,7 @@
 #!/bin/bash
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 
 # Shared command list for help text and completions.
 MOLE_COMMANDS=(

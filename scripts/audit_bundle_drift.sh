@@ -1,4 +1,7 @@
 #!/bin/bash
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # Bundle drift audit.
 #
 # Enumerates bundle IDs of all apps in /System/Applications and /Applications

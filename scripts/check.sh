@@ -1,4 +1,7 @@
 #!/bin/bash
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # Code quality checks for Mole.
 # Auto-formats code, then runs lint and syntax checks.
 

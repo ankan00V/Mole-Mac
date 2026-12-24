@@ -1,4 +1,7 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # Verify release binaries keep an intentional minimum macOS version.
 
 set -euo pipefail

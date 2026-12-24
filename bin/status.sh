@@ -1,4 +1,7 @@
 #!/bin/bash
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # Mole - Status command.
 # Runs the Go system status panel.
 # Shows live system metrics.

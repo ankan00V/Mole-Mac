@@ -1,4 +1,7 @@
 #!/bin/bash
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # Mole - Analyze command.
 # Runs the Go disk analyzer UI.
 # Uses bundled analyze-go binary.

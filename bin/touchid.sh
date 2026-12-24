@@ -1,4 +1,7 @@
 #!/bin/bash
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # Mole - Touch ID command.
 # Configures sudo with Touch ID.
 # Guided toggle with safety checks.

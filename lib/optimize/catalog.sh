@@ -1,4 +1,7 @@
 #!/bin/bash
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # Canonical optimization task metadata and handler ownership.
 
 set -euo pipefail

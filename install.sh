@@ -1,4 +1,7 @@
 #!/bin/bash
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # Mole - Installer for manual installs.
 # Fetches source/binaries and installs to prefix.
 # Supports update and edge installs.

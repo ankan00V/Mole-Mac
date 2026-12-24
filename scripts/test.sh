@@ -1,4 +1,7 @@
 #!/bin/bash
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # Test runner for Mole.
 # Runs unit, Go, and integration tests.
 # Exits non-zero on failures.

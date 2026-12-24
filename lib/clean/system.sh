@@ -1,4 +1,7 @@
 #!/bin/bash
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # System-Level Cleanup Module (requires sudo).
 set -euo pipefail
 

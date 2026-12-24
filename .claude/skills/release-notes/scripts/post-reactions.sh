@@ -1,4 +1,7 @@
 #!/bin/bash
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # Add the standard six reactions (+1, laugh, hooray, heart, rocket, eyes) to a
 # tw93/Mole release. Usage: post-reactions.sh V<version>
 

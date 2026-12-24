@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 // Package units centralizes byte-size formatting helpers shared by the analyze
 // and status commands.
 //

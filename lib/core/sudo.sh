@@ -1,4 +1,7 @@
 #!/bin/bash
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # Sudo Session Manager
 # Unified sudo authentication and keepalive management
 

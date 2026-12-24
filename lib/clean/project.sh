@@ -1,4 +1,7 @@
 #!/bin/bash
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # Project Purge Module (mo purge).
 # Removes heavy project build artifacts and dependencies.
 set -euo pipefail

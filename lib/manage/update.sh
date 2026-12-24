@@ -1,4 +1,7 @@
 #!/bin/bash
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # Mole self-update: version discovery (GitHub + Homebrew), install-channel
 # detection, the update-available banner cache, and the update flow itself.
 # Extracted from the `mole` dispatcher, which now only routes.

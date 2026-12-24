@@ -1,4 +1,7 @@
 #!/bin/bash
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # Create Raycast script commands and Alfred keywords for Mole (clean + uninstall).
 
 set -euo pipefail

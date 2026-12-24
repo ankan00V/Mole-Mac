@@ -1,4 +1,7 @@
 #!/bin/bash
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # Mole - Optimize command.
 # Runs system maintenance tasks.
 # Supports dry-run where applicable.

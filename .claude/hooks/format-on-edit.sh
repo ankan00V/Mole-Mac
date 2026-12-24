@@ -1,4 +1,7 @@
 #!/bin/bash
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # Format files changed by Claude Code with the project's configured formatters.
 # Stdin is the tool hook payload (JSON). Failures must not block the edit.
 

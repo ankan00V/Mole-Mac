@@ -1,4 +1,7 @@
 #!/bin/bash
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # Whitelist management functionality
 # Shows actual files that would be deleted by dry-run
 

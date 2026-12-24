@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """Find shell functions that are the same code wearing different names.
 
 Grepping for a name does not find this class. The copies that matter are the

@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 // Package main: status preferences store.
 //
 // Persisted preferences live in a tiny `key=value` file (one pair per line) at

@@ -1,4 +1,7 @@
 #!/bin/bash
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # Mole - Clean command.
 # Runs cleanup modules with optional sudo.
 # Supports dry-run and whitelist.
